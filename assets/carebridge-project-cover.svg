@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+  <rect width="2400" height="1600" fill="#FFFDFD"/>
+  <rect x="116" y="112" width="2168" height="1376" rx="72" fill="#FFFFFF" stroke="#ECECEC" stroke-width="3"/>
+
+  <g transform="translate(1440 310)">
+    <rect x="0" y="0" width="650" height="650" rx="130" fill="#FFF6F8"/>
+    <circle cx="325" cy="325" r="234" fill="#FFF8FA"/>
+    <circle cx="132" cy="148" r="39" fill="#1F2937"/>
+    <circle cx="513" cy="511" r="71" fill="#F8BBD0"/>
+    <path d="M153 356 L279 482 L506 231" fill="none" stroke="#E8A2B8" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M325 122 V492 M140 307 H510" fill="none" stroke="#4F7EF7" stroke-width="88" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(256 344)">
+    <text x="0" y="0" fill="#1F2937" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="0">CareBridge</text>
+    <rect x="0" y="74" width="100" height="10" rx="5" fill="#F8BBD0"/>
+    <text x="0" y="262" fill="#1F2937" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="700" letter-spacing="0">Your healthcare,</text>
+    <text x="0" y="422" fill="#1F2937" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="700" letter-spacing="0">made clearer.</text>
+    <text x="0" y="556" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="400" letter-spacing="0">Prepare for appointments. Capture what matters.</text>
+    <text x="0" y="620" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="400" letter-spacing="0">Leave with clear next steps.</text>
+  </g>
+
+  <g transform="translate(256 1210)">
+    <rect x="0" y="0" width="474" height="128" rx="64" fill="#EEF3FF"/>
+    <circle cx="64" cy="64" r="28" fill="#4F7EF7"/>
+    <path d="M52 64 L61 73 L78 53" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="116" y="78" fill="#4F7EF7" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="0">Patient-first care</text>
+
+    <rect x="504" y="0" width="436" height="128" rx="64" fill="#FFF6F8"/>
+    <circle cx="568" cy="64" r="28" fill="#E8A2B8"/>
+    <path d="M558 64 L566 72 L580 54" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="620" y="78" fill="#A85F73" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="0">Private by design</text>
+  </g>
+</svg>

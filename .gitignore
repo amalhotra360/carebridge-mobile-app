@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.expo-home/
+Library/
+.gradle/
+dist/
+.local/
+.DS_Store
+*.log
+.env
+.env.*
